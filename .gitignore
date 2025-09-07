@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Environments
+.venv/
+.env
+.env.*
+
+# Data/Cache/Artifacts
+cache/
+*.pkl
+*.json
+*.csv
+
+# Maps/Reports (uncomment to include if needed)
+*.html
+performance_comparison.png
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
